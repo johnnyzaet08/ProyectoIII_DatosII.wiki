@@ -1,5 +1,5 @@
 # Huffman Code
-El huffman code se utiliza para comprimir y descomprimir los archivos .txt sin pérdida de datos. Fue creado por David A. Huffman mientras era estudiante del MIT. 
+El huffman code se utiliza para comprimir y descomprimir los archivos .txt sin pérdida de datos. Fue creado por David A. Huffman mientras era estudiante del MIT. Para este algoritmo de compresión se debe asignar un peso a cada caracter según su frecuencia de aparición. Los caracteres de mayor frecuencia tienen código más corto, mientras que los caracteres de menor frecuencia tienen un código más largo.
 
 ```
 Procedure Huffman(C):     // C is the set of n characters and related information
