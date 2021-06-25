@@ -1,1 +1,1 @@
-.
+![](https://lucid.app/publicSegments/view/3a76bef2-a041-4004-a1f6-a36793082290/image.png)
