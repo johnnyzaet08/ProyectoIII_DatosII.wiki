@@ -1,4 +1,4 @@
-#Huffman Code
+# Huffman Code
 El huffman code se utiliza para comprimir y descomprimir los archivos .txt sin pérdida de datos. Fue creado por David A. Huffman mientras era estudiante del MIT. 
 
 ```
