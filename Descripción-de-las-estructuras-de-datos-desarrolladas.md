@@ -1,22 +1,6 @@
 # Árbol Binario
 El árbol binario se implementa para la funcionalidad del algoritmo Huffman code. Se crea para poder almacenar los nodos que fueron ordenados para codificar los caracteres del archivo .txt. Estos nodos se agregan en el árbol se entran según el orden que tengan en una cola de prioridad tomando en cuenta la frecuencia de cada caracter en el nodo. Además, cada nodo debe tener la posibilidad de tener dos nodos hijos, de aquí es por lo que se vuelve un árbol binario.
-```
-Procedure Huffman(C):     // C is the set of n characters and related information
-n = C.size
-Q = priority_queue()
-for i = 1 to n
-    n = node(C[i])
-    Q.push(n)
-end for
-while Q.size() is not equal to 1
-    Z = new node()
-    Z.left = x = Q.pop
-    Z.right = y = Q.pop
-    Z.frequency = x.frequency + y.frequency
-    Q.push(Z)
-end while
-Return Q
-```
+
 Métodos:
 
 ```c++
